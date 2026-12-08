@@ -11,4 +11,11 @@ Ce projet a pour objectif d'analyser deux jeux de données de référence (les p
 1. Cloner le dépôt et installer les dépendances nécessaires :
    ```bash
    pip install -r requirements.txt
+   ```
+
+## 📁 Structure du projet
+* `exercice_01/` à `exercice_05/` : Exercices sur les bases de Python.
+* `exercice_06/` à `exercice_12/` : Notebooks d'analyse de données (Titanic et Taxis).
+* `data/` : Jeux de données bruts (`raw/`) et nettoyés (`processed/`).
+* `figures/` : Graphiques générés par les notebooks.
 
